@@ -71,7 +71,7 @@ The 48×48 mm Inkbird fits snugly in a 50×50 mm aluminium square tube mounted o
 
 ## Settings and tuning
 
-The Inkbird's auto-tune gives poor results, and values I found online often don't match my model's parameter ranges. After some back-and-forth tuning by hand, warmup is now fast and the block temperature recovers quickly during a shot. I started with settings I found online and ended up with the values in the right-most column:
+The Inkbird's auto-tune gives poor results, and values I found online often don't match my model's parameter ranges. After some back-and-forth tuning by hand, warmup is now fast and the block temperature recovers quickly during a shot. I started with settings I found online and ended up with the values in the right-most column. Note that the Inkbird manual isn't very clear about what these parameters concretely represent, so adjusting them is mostly an empirical process:
 
 |Parameter|Meaning|Start|Final|
 |---|---|---|---|

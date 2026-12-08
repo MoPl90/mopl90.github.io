@@ -2,8 +2,8 @@
 title: "Retrofitting a Quickmill Orione with an Inkbird PID"
 tags: [coffee]
 description: "A PID controller replaces the Orione's coffee thermostat and holds the thermoblock within ±0.5 °C instead of letting it swing."
-hero: /assets/img/posts/espresso-pid-mod/hero-wide.jpeg
-hero_alt: "The Inkbird PID controller mounted on top of the Quickmill Orione 3000, showing 107.0 °C, reflected in the machine's polished top"
+hero: /assets/img/posts/espresso-pid-mod/hero-wide-v2.jpeg
+hero_alt: "The Inkbird PID controller mounted on top of the Quickmill Orione 3000, with both the measured and the set temperature reading 107.0 °C"
 ---
 
 ## Introduction
